@@ -1,0 +1,2 @@
+# fast_stable_diffusion_AUTOMATIC1111
+fast_stable_diffusion_AUTOMATIC1111
